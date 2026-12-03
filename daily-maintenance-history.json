@@ -1,12 +1,12 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-30T21:57:20.523Z",
+  "updatedAt": "2026-12-03T10:59:42.503Z",
   "latest": {
-    "id": "webscan-2026-11-30T21:57:20.523Z",
-    "checkedAt": "2026-11-30T21:57:20.523Z",
-    "startedAt": "2026-11-30T21:55:02.071Z",
-    "completedAt": "2026-11-30T21:57:20.523Z",
-    "durationSeconds": 138,
+    "id": "webscan-2026-12-03T10:59:42.503Z",
+    "checkedAt": "2026-12-03T10:59:42.503Z",
+    "startedAt": "2026-12-03T10:57:23.614Z",
+    "completedAt": "2026-12-03T10:59:42.503Z",
+    "durationSeconds": 139,
     "triggerEvent": "schedule",
     "source": "github-actions-technical-scan",
     "status": "yellow",
@@ -15,7 +15,7 @@
       "pagesChecked": 125,
       "linksChecked": 219,
       "browserPagesChecked": 24,
-      "imagesChecked": 72,
+      "imagesChecked": 70,
       "unverified": 1,
       "publicExternalLinksAttempted": 95,
       "publicExternalLinksDiscovered": 95,
@@ -28,151 +28,151 @@
         "state": "pass",
         "detail": "Title: Doc Jaks | BBQ Sauces, Books &amp; Music",
         "url": "https://www.docjaks.com/",
-        "checkedAt": "2026-11-30T21:57:20.043Z"
+        "checkedAt": "2026-12-03T10:59:41.921Z"
       },
       {
         "label": "Meta description",
         "state": "pass",
         "detail": "Meta description present.",
         "url": "https://www.docjaks.com/",
-        "checkedAt": "2026-11-30T21:57:20.043Z"
+        "checkedAt": "2026-12-03T10:59:41.921Z"
       },
       {
         "label": "Canonical URL",
         "state": "pass",
         "detail": "Canonical: https://www.docjaks.com",
         "url": "https://www.docjaks.com/",
-        "checkedAt": "2026-11-30T21:57:20.043Z"
+        "checkedAt": "2026-12-03T10:59:41.921Z"
       },
       {
         "label": "Noindex check",
         "state": "pass",
         "detail": "No meta noindex detected; indexing itself not verified.",
         "url": "https://www.docjaks.com/",
-        "checkedAt": "2026-11-30T21:57:20.043Z"
+        "checkedAt": "2026-12-03T10:59:41.921Z"
       },
       {
         "label": "Page title",
         "state": "pass",
         "detail": "Title: SM Welcome | Doc Jaks",
         "url": "https://www.docjaks.com/sm-welcome",
-        "checkedAt": "2026-11-30T21:57:20.076Z"
+        "checkedAt": "2026-12-03T10:59:41.943Z"
       },
       {
         "label": "Meta description",
         "state": "pass",
         "detail": "Meta description present.",
         "url": "https://www.docjaks.com/sm-welcome",
-        "checkedAt": "2026-11-30T21:57:20.076Z"
+        "checkedAt": "2026-12-03T10:59:41.943Z"
       },
       {
         "label": "Canonical URL",
         "state": "pass",
         "detail": "Canonical: https://www.docjaks.com/sm-welcome",
         "url": "https://www.docjaks.com/sm-welcome",
-        "checkedAt": "2026-11-30T21:57:20.076Z"
+        "checkedAt": "2026-12-03T10:59:41.943Z"
       },
       {
         "label": "Noindex check",
         "state": "pass",
         "detail": "No meta noindex detected; indexing itself not verified.",
         "url": "https://www.docjaks.com/sm-welcome",
-        "checkedAt": "2026-11-30T21:57:20.076Z"
+        "checkedAt": "2026-12-03T10:59:41.943Z"
       },
       {
         "label": "Robots.txt",
         "state": "pass",
         "detail": "Robots file responded; crawling rules may still require review.",
         "url": "https://www.docjaks.com/robots.txt",
-        "checkedAt": "2026-11-30T21:57:20.129Z"
+        "checkedAt": "2026-12-03T10:59:41.961Z"
       },
       {
         "label": "Sitemap index",
         "state": "pass",
         "detail": "XML sitemap index has location entries.",
         "url": "https://www.docjaks.com/sitemap.xml",
-        "checkedAt": "2026-11-30T21:57:20.161Z"
+        "checkedAt": "2026-12-03T10:59:41.977Z"
       }
     ],
     "backendChecks": [
-      {
-        "label": "DJOMS Maintenance direct page",
-        "state": "pass",
-        "detail": "Public site replied HTTP 200.",
-        "url": "https://djoms-social-command.vercel.app/maintenance",
-        "checkedAt": "2026-11-30T21:57:20.028Z"
-      },
       {
         "label": "DJOMS owner dashboard",
         "state": "pass",
         "detail": "Public site replied HTTP 200.",
         "url": "https://djoms-social-command.vercel.app/",
-        "checkedAt": "2026-11-30T21:57:20.031Z"
-      },
-      {
-        "label": "GA4 analytics API route",
-        "state": "login-required",
-        "detail": "HTTP 401: sign-in required. Underlying service authorization has not been tested.",
-        "url": "https://djoms-social-command.vercel.app/api/meta/ga4-status",
-        "checkedAt": "2026-11-30T21:57:20.149Z"
-      },
-      {
-        "label": "Search Console API route",
-        "state": "login-required",
-        "detail": "HTTP 401: sign-in required. Underlying service authorization has not been tested.",
-        "url": "https://djoms-social-command.vercel.app/api/meta/seo-status",
-        "checkedAt": "2026-11-30T21:57:20.202Z"
-      },
-      {
-        "label": "Bing Webmaster API route",
-        "state": "login-required",
-        "detail": "HTTP 401: sign-in required. Underlying service authorization has not been tested.",
-        "url": "https://djoms-social-command.vercel.app/api/meta/bing-status",
-        "checkedAt": "2026-11-30T21:57:20.205Z"
+        "checkedAt": "2026-12-03T10:59:41.934Z"
       },
       {
         "label": "Owner Maintenance History service",
         "state": "login-required",
         "detail": "HTTP 401: sign-in required. Underlying service authorization has not been tested.",
         "url": "https://djoms-social-command.vercel.app/api/meta/maintenance-health",
-        "checkedAt": "2026-11-30T21:57:20.224Z"
+        "checkedAt": "2026-12-03T10:59:42.067Z"
+      },
+      {
+        "label": "DJOMS Maintenance direct page",
+        "state": "pass",
+        "detail": "Public site replied HTTP 200.",
+        "url": "https://djoms-social-command.vercel.app/maintenance",
+        "checkedAt": "2026-12-03T10:59:42.075Z"
+      },
+      {
+        "label": "Bing Webmaster API route",
+        "state": "login-required",
+        "detail": "HTTP 401: sign-in required. Underlying service authorization has not been tested.",
+        "url": "https://djoms-social-command.vercel.app/api/meta/bing-status",
+        "checkedAt": "2026-12-03T10:59:42.079Z"
       },
       {
         "label": "Outlaw Radio public website",
         "state": "pass",
         "detail": "Public site replied HTTP 200.",
         "url": "https://outlawradio5150.com/",
-        "checkedAt": "2026-11-30T21:57:20.232Z"
+        "checkedAt": "2026-12-03T10:59:42.088Z"
+      },
+      {
+        "label": "GA4 analytics API route",
+        "state": "login-required",
+        "detail": "HTTP 401: sign-in required. Underlying service authorization has not been tested.",
+        "url": "https://djoms-social-command.vercel.app/api/meta/ga4-status",
+        "checkedAt": "2026-12-03T10:59:42.094Z"
+      },
+      {
+        "label": "Search Console API route",
+        "state": "login-required",
+        "detail": "HTTP 401: sign-in required. Underlying service authorization has not been tested.",
+        "url": "https://djoms-social-command.vercel.app/api/meta/seo-status",
+        "checkedAt": "2026-12-03T10:59:42.118Z"
       },
       {
         "label": "DJOMS account authorization",
         "state": "login-required",
         "detail": "HTTP 401: sign-in required. Underlying service authorization has not been tested.",
         "url": "https://djoms-social-command.vercel.app/api/meta/status",
-        "checkedAt": "2026-11-30T21:57:20.523Z"
+        "checkedAt": "2026-12-03T10:59:42.503Z"
       }
     ],
     "securityChecks": [
-      {
-        "label": "Owner-only security report",
-        "state": "pass",
-        "detail": "Signed-out request rejected (HTTP 401). Access control was observed on this route, not a full penetration test.",
-        "url": "https://djoms-meta-bridge.vercel.app/api/meta/security-watch?range=today",
-        "checkedAt": "2026-11-30T21:57:20.167Z"
-      },
       {
         "label": "Owner-only visitor intelligence",
         "state": "pass",
         "detail": "Signed-out request rejected (HTTP 401). Access control was observed on this route, not a full penetration test.",
         "url": "https://djoms-meta-bridge.vercel.app/api/meta/visitor-intelligence?range=today",
-        "checkedAt": "2026-11-30T21:57:20.178Z"
+        "checkedAt": "2026-12-03T10:59:42.124Z"
+      },
+      {
+        "label": "Owner-only security report",
+        "state": "pass",
+        "detail": "Signed-out request rejected (HTTP 401). Access control was observed on this route, not a full penetration test.",
+        "url": "https://djoms-meta-bridge.vercel.app/api/meta/security-watch?range=today",
+        "checkedAt": "2026-12-03T10:59:42.143Z"
       },
       {
         "label": "Foreign-origin browser preflight",
         "state": "pass",
         "detail": "Foreign Origin was not granted browser cross-origin access (HTTP 403). This does not stop scripted HTTP requests outside browsers.",
         "url": "https://djoms-meta-bridge.vercel.app/api/meta/visitor-event",
-        "checkedAt": "2026-11-30T21:57:20.234Z"
+        "checkedAt": "2026-12-03T10:59:42.172Z"
       }
     ],
     "pitKreweJourney": [
@@ -261,6 +261,265 @@
     ]
   },
   "history": [
+    {
+      "id": "webscan-2026-12-03T10:59:42.503Z",
+      "checkedAt": "2026-12-03T10:59:42.503Z",
+      "startedAt": "2026-12-03T10:57:23.614Z",
+      "completedAt": "2026-12-03T10:59:42.503Z",
+      "durationSeconds": 139,
+      "triggerEvent": "schedule",
+      "source": "github-actions-technical-scan",
+      "status": "yellow",
+      "summary": "Review flagged items or parts that could not be verified.",
+      "coverage": {
+        "pagesChecked": 125,
+        "linksChecked": 219,
+        "browserPagesChecked": 24,
+        "imagesChecked": 70,
+        "unverified": 1,
+        "publicExternalLinksAttempted": 95,
+        "publicExternalLinksDiscovered": 95,
+        "publicExternalLinksExcluded": 29
+      },
+      "issues": [],
+      "seoChecks": [
+        {
+          "label": "Page title",
+          "state": "pass",
+          "detail": "Title: Doc Jaks | BBQ Sauces, Books &amp; Music",
+          "url": "https://www.docjaks.com/",
+          "checkedAt": "2026-12-03T10:59:41.921Z"
+        },
+        {
+          "label": "Meta description",
+          "state": "pass",
+          "detail": "Meta description present.",
+          "url": "https://www.docjaks.com/",
+          "checkedAt": "2026-12-03T10:59:41.921Z"
+        },
+        {
+          "label": "Canonical URL",
+          "state": "pass",
+          "detail": "Canonical: https://www.docjaks.com",
+          "url": "https://www.docjaks.com/",
+          "checkedAt": "2026-12-03T10:59:41.921Z"
+        },
+        {
+          "label": "Noindex check",
+          "state": "pass",
+          "detail": "No meta noindex detected; indexing itself not verified.",
+          "url": "https://www.docjaks.com/",
+          "checkedAt": "2026-12-03T10:59:41.921Z"
+        },
+        {
+          "label": "Page title",
+          "state": "pass",
+          "detail": "Title: SM Welcome | Doc Jaks",
+          "url": "https://www.docjaks.com/sm-welcome",
+          "checkedAt": "2026-12-03T10:59:41.943Z"
+        },
+        {
+          "label": "Meta description",
+          "state": "pass",
+          "detail": "Meta description present.",
+          "url": "https://www.docjaks.com/sm-welcome",
+          "checkedAt": "2026-12-03T10:59:41.943Z"
+        },
+        {
+          "label": "Canonical URL",
+          "state": "pass",
+          "detail": "Canonical: https://www.docjaks.com/sm-welcome",
+          "url": "https://www.docjaks.com/sm-welcome",
+          "checkedAt": "2026-12-03T10:59:41.943Z"
+        },
+        {
+          "label": "Noindex check",
+          "state": "pass",
+          "detail": "No meta noindex detected; indexing itself not verified.",
+          "url": "https://www.docjaks.com/sm-welcome",
+          "checkedAt": "2026-12-03T10:59:41.943Z"
+        },
+        {
+          "label": "Robots.txt",
+          "state": "pass",
+          "detail": "Robots file responded; crawling rules may still require review.",
+          "url": "https://www.docjaks.com/robots.txt",
+          "checkedAt": "2026-12-03T10:59:41.961Z"
+        },
+        {
+          "label": "Sitemap index",
+          "state": "pass",
+          "detail": "XML sitemap index has location entries.",
+          "url": "https://www.docjaks.com/sitemap.xml",
+          "checkedAt": "2026-12-03T10:59:41.977Z"
+        }
+      ],
+      "backendChecks": [
+        {
+          "label": "DJOMS owner dashboard",
+          "state": "pass",
+          "detail": "Public site replied HTTP 200.",
+          "url": "https://djoms-social-command.vercel.app/",
+          "checkedAt": "2026-12-03T10:59:41.934Z"
+        },
+        {
+          "label": "Owner Maintenance History service",
+          "state": "login-required",
+          "detail": "HTTP 401: sign-in required. Underlying service authorization has not been tested.",
+          "url": "https://djoms-social-command.vercel.app/api/meta/maintenance-health",
+          "checkedAt": "2026-12-03T10:59:42.067Z"
+        },
+        {
+          "label": "DJOMS Maintenance direct page",
+          "state": "pass",
+          "detail": "Public site replied HTTP 200.",
+          "url": "https://djoms-social-command.vercel.app/maintenance",
+          "checkedAt": "2026-12-03T10:59:42.075Z"
+        },
+        {
+          "label": "Bing Webmaster API route",
+          "state": "login-required",
+          "detail": "HTTP 401: sign-in required. Underlying service authorization has not been tested.",
+          "url": "https://djoms-social-command.vercel.app/api/meta/bing-status",
+          "checkedAt": "2026-12-03T10:59:42.079Z"
+        },
+        {
+          "label": "Outlaw Radio public website",
+          "state": "pass",
+          "detail": "Public site replied HTTP 200.",
+          "url": "https://outlawradio5150.com/",
+          "checkedAt": "2026-12-03T10:59:42.088Z"
+        },
+        {
+          "label": "GA4 analytics API route",
+          "state": "login-required",
+          "detail": "HTTP 401: sign-in required. Underlying service authorization has not been tested.",
+          "url": "https://djoms-social-command.vercel.app/api/meta/ga4-status",
+          "checkedAt": "2026-12-03T10:59:42.094Z"
+        },
+        {
+          "label": "Search Console API route",
+          "state": "login-required",
+          "detail": "HTTP 401: sign-in required. Underlying service authorization has not been tested.",
+          "url": "https://djoms-social-command.vercel.app/api/meta/seo-status",
+          "checkedAt": "2026-12-03T10:59:42.118Z"
+        },
+        {
+          "label": "DJOMS account authorization",
+          "state": "login-required",
+          "detail": "HTTP 401: sign-in required. Underlying service authorization has not been tested.",
+          "url": "https://djoms-social-command.vercel.app/api/meta/status",
+          "checkedAt": "2026-12-03T10:59:42.503Z"
+        }
+      ],
+      "securityChecks": [
+        {
+          "label": "Owner-only visitor intelligence",
+          "state": "pass",
+          "detail": "Signed-out request rejected (HTTP 401). Access control was observed on this route, not a full penetration test.",
+          "url": "https://djoms-meta-bridge.vercel.app/api/meta/visitor-intelligence?range=today",
+          "checkedAt": "2026-12-03T10:59:42.124Z"
+        },
+        {
+          "label": "Owner-only security report",
+          "state": "pass",
+          "detail": "Signed-out request rejected (HTTP 401). Access control was observed on this route, not a full penetration test.",
+          "url": "https://djoms-meta-bridge.vercel.app/api/meta/security-watch?range=today",
+          "checkedAt": "2026-12-03T10:59:42.143Z"
+        },
+        {
+          "label": "Foreign-origin browser preflight",
+          "state": "pass",
+          "detail": "Foreign Origin was not granted browser cross-origin access (HTTP 403). This does not stop scripted HTTP requests outside browsers.",
+          "url": "https://djoms-meta-bridge.vercel.app/api/meta/visitor-event",
+          "checkedAt": "2026-12-03T10:59:42.172Z"
+        }
+      ],
+      "pitKreweJourney": [
+        {
+          "target": "Social welcome",
+          "device": "desktop",
+          "url": "https://www.docjaks.com/sm-welcome",
+          "http": 200,
+          "result": "requires-manual-visual-verification",
+          "actions": 19,
+          "relevant": [],
+          "forms": [],
+          "embeds": [],
+          "textLength": 29,
+          "bodyImages": 3,
+          "frameHosts": [
+            "www.docjaks.com"
+          ],
+          "warning": "Page loaded does not prove a completed registration or successful welcome automation."
+        },
+        {
+          "target": "Social welcome",
+          "device": "mobile",
+          "url": "https://www.docjaks.com/sm-welcome",
+          "http": 200,
+          "result": "requires-manual-visual-verification",
+          "actions": 19,
+          "relevant": [],
+          "forms": [],
+          "embeds": [],
+          "textLength": 29,
+          "bodyImages": 3,
+          "frameHosts": [
+            "www.docjaks.com"
+          ],
+          "warning": "Page loaded does not prove a completed registration or successful welcome automation."
+        },
+        {
+          "target": "Pit Krewe signup",
+          "device": "desktop",
+          "url": "https://www.docjaks.com/pit-krewe",
+          "http": 200,
+          "result": "requires-manual-visual-verification",
+          "actions": 13,
+          "relevant": [],
+          "forms": [],
+          "embeds": [],
+          "textLength": 22,
+          "bodyImages": 3,
+          "frameHosts": [
+            "www.docjaks.com"
+          ],
+          "warning": "Page loaded does not prove a completed registration or successful welcome automation."
+        },
+        {
+          "target": "Pit Krewe signup",
+          "device": "mobile",
+          "url": "https://www.docjaks.com/pit-krewe",
+          "http": 200,
+          "result": "requires-manual-visual-verification",
+          "actions": 13,
+          "relevant": [],
+          "forms": [],
+          "embeds": [],
+          "textLength": 22,
+          "bodyImages": 3,
+          "frameHosts": [
+            "www.docjaks.com"
+          ],
+          "warning": "Page loaded does not prove a completed registration or successful welcome automation."
+        }
+      ],
+      "autoRecovered": [],
+      "recurringAlerts": [],
+      "notes": [
+        "Image-led desktop page responded normally: https://www.docjaks.com/ (22 selectable characters, 3 loaded images). Full layout and user interactions are not verified by this check.",
+        "Image-led mobile page responded normally: https://www.docjaks.com/ (22 selectable characters, 3 loaded images). Full layout and user interactions are not verified by this check.",
+        "Image-led desktop page responded normally: https://www.docjaks.com/sm-welcome (29 selectable characters, 2 loaded images). Full layout and user interactions are not verified by this check.",
+        "Image-led mobile page responded normally: https://www.docjaks.com/sm-welcome (29 selectable characters, 2 loaded images). Full layout and user interactions are not verified by this check.",
+        "Image-led desktop page responded normally: https://www.docjaks.com/pit-krewe (22 selectable characters, 2 loaded images). Full layout and user interactions are not verified by this check.",
+        "Image-led mobile page responded normally: https://www.docjaks.com/pit-krewe (22 selectable characters, 2 loaded images). Full layout and user interactions are not verified by this check.",
+        "Image-led desktop page responded normally: https://www.docjaks.com/outlaw-radio-5150 (22 selectable characters, 2 loaded images). Full layout and user interactions are not verified by this check.",
+        "Image-led mobile page responded normally: https://www.docjaks.com/outlaw-radio-5150 (22 selectable characters, 2 loaded images). Full layout and user interactions are not verified by this check.",
+        "Unable to verify external link http://place.it",
+        "29 analytics/tracking/infrastructure URLs intentionally excluded from visitor-link testing."
+      ]
+    },
     {
       "id": "webscan-2026-11-30T21:57:20.523Z",
       "checkedAt": "2026-11-30T21:57:20.523Z",
